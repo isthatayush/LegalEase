@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LegalEase – Law made simple for everyone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Circuit board background -->
+            <path d="M8 12C8 12 12 8 24 8C36 8 40 12 40 12C40 12 36 16 24 16C12 16 8 12 8 12Z" stroke="#1e40af" stroke-width="3" fill="none"/>
+            <path d="M8 36C8 36 12 32 24 32C36 32 40 36 40 36C40 36 36 40 24 40C12 40 8 36 8 36Z" stroke="#1e40af" stroke-width="3" fill="none"/>
+            <path d="M12 8C12 8 8 12 8 24C8 36 12 40 12 40C12 40 16 36 16 24C16 12 12 8 12 8Z" stroke="#1e40af" stroke-width="3" fill="none"/>
+            <path d="M36 8C36 8 40 12 40 24C40 36 36 40 36 40C36 40 32 36 32 24C32 12 36 8 36 8Z" stroke="#1e40af" stroke-width="3" fill="none"/>
+            <!-- Circuit nodes -->
+            <circle cx="12" cy="12" r="2" fill="#1e40af"/>
+            <circle cx="36" cy="12" r="2" fill="#1e40af"/>
+            <circle cx="12" cy="36" r="2" fill="#1e40af"/>
+            <circle cx="36" cy="36" r="2" fill="#1e40af"/>
+            <!-- Scale of Justice -->
+            <path d="M24 8L24 16" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M20 20L28 20" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M18 22L18 28" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M30 22L30 28" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M16 30L20 30" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M28 30L32 30" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M18 32L18 36" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M30 32L30 36" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 16L24 24" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 24L24 32" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 32L24 40" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="title" data-i18n="app_name">LegalEase</h1>
+          <p class="tagline" data-i18n="tagline">Law made simple for everyone</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button id="sosBtn" class="sos-button" aria-label="Emergency Legal Help">
+          <span class="sos-icon">🚨</span>
+        </button>
+        <button id="apiSettingsBtn" class="api-settings-button" aria-label="AI Settings">
+          <span class="api-icon">⚙️</span>
+        </button>
+        <button id="themeSwitch" class="theme-switch" aria-label="Theme: Adaptive" data-mode="auto">
+          <span class="opt" data-opt="light">☀️</span>
+          <span class="opt" data-opt="dark">🌙</span>
+          <span class="opt" data-opt="auto">🖥️</span>
+          <span class="thumb" aria-hidden="true"></span>
+        </button>
+        <div class="lang-toggle">
+          <button id="lang-en" class="btn btn-ghost active">EN</button>
+          <button id="lang-hi" class="btn btn-ghost">हिंदी</button>
+        </div> 
+      </div>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="main">
+      <div class="search-card">
+        <label for="query" class="sr-only" data-i18n="search_label">Describe your problem</label>
+        <div class="searchbar">
+          <input id="query" type="text" placeholder="Describe your problem in simple words…" data-i18n-placeholder="search_placeholder" autocomplete="off">
+          <button id="voiceBtn" class="voice-btn" aria-label="Voice Input" title="Voice Input">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 1C10.34 1 9 2.34 9 4V12C9 13.66 10.34 15 12 15C13.66 15 15 13.66 15 12V4C15 2.34 13.66 1 12 1Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M19 10V12C19 15.87 15.87 19 12 19C8.13 19 5 15.87 5 12V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 19V23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 23H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="sr-only" data-i18n="voice_input">Voice Input</span>
+          </button>
+          <button id="searchBtn" class="send-btn" aria-label="Ask AI">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="sr-only" data-i18n="ask_ai">Ask AI</span>
+          </button>
+        </div>
+        <div class="document-upload">
+          <input type="file" id="documentUpload" accept=".pdf,.doc,.docx,.txt" style="display: none;">
+          <button id="uploadBtn" class="upload-btn" aria-label="Upload Document" title="Upload Legal Document">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M14 2V8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 13H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 17H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="sr-only" data-i18n="upload_document">Upload Document</span>
+          </button>
+        </div>
+        <div class="quick-buttons" role="group" aria-label="Quick topics">
+          <button class="chip" data-topic="fraud" data-i18n="fraud">Fraud</button>
+          <button class="chip" data-topic="harassment" data-i18n="harassment">Harassment</button>
+          <button class="chip" data-topic="cybercrime" data-i18n="cybercrime">Cybercrime</button>
+          <button class="chip" data-topic="property" data-i18n="property_dispute">Property Dispute</button>
+          <button class="chip" data-topic="consumer" data-i18n="consumer_issue">Consumer Issue</button>
+        </div>
+      </div>
+
+      <div id="aiResults" class="card results" aria-live="polite" aria-busy="false">
+        <div class="placeholder" data-i18n="results_placeholder">Type your problem and press Ask AI to see guidance.</div>
+      </div>
+
+      <div class="card complaint">
+        <h2 data-i18n="complaint_title">Complaint Draft Generator</h2>
+        <p class="muted" data-i18n="complaint_desc">Fill the form to auto-generate a simple complaint you can submit.</p>
+        <form id="complaintForm">
+          <div class="grid">
+            <div class="field">
+              <label for="fullName" data-i18n="name">Name</label>
+              <input id="fullName" type="text" required>
+            </div>
+            <div class="field">
+              <label for="address" data-i18n="address">Address</label>
+              <input id="address" type="text" required>
+            </div>
+            <div class="field">
+              <label for="incidentDate" data-i18n="incident_date">Incident Date</label>
+              <input id="incidentDate" type="date">
+            </div>
+            <div class="field">
+              <label for="incidentPlace" data-i18n="incident_place">Incident Place</label>
+              <input id="incidentPlace" type="text">
+            </div>
+            <div class="field field-full">
+              <label for="incidentDetails" data-i18n="incident_details">Incident Details</label>
+              <textarea id="incidentDetails" rows="4" required></textarea>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" id="generateDraft" class="btn" data-i18n="generate_draft">Generate Draft</button>
+            <button type="button" id="downloadDoc" class="btn btn-secondary" disabled data-i18n="download_complaint">Download PDF</button>
+          </div>
+        </form>
+        <div id="draftPreview" class="draft" hidden></div>
+        
+        <div class="complaint-box">
+          <h3 data-i18n="complaint_box_title">Submit Your Complaint</h3>
+          <p class="muted" data-i18n="complaint_box_desc">Use this box to submit your complaint directly to the relevant authority.</p>
+          <div class="complaint-actions">
+            <button type="button" id="submitComplaint" class="btn btn-primary" data-i18n="submit_complaint">Submit Complaint</button>
+            <button type="button" id="saveDraft" class="btn btn-secondary" data-i18n="save_draft">Save as Draft</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="card">
+        <div class="card-header-toggle">
+          <h3 data-i18n="did_you_know">Did you know?</h3>
+          <div class="header-buttons">
+            <button id="autoscrollBtn" class="autoscroll-btn" aria-label="Toggle autoscroll" title="Start/Stop autoscroll">
+              ▶️ Start Autoscroll
+            </button>
+            <button id="toggleSnippets" class="toggle-btn" aria-label="Toggle Did you know content" aria-expanded="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <ul id="snippets" class="snippets"></ul>
+        <div id="snippet-nav" class="snippet-navigation"></div>
+      </div>
+      <div class="card future">
+        <h3 data-i18n="future_scope">Future scope</h3>
+        <ul class="future-list">
+          <li><strong data-i18n="lawyer_connect">Lawyer Connect</strong> – <span data-i18n="coming_soon">coming soon</span></li>
+          <li><strong data-i18n="ecourts_integration">eCourts integration</strong> – <span data-i18n="coming_soon">coming soon</span></li>
+          <li><strong data-i18n="voice_query_support">Voice query support</strong> – <span data-i18n="coming_soon">coming soon</span></li>
+        </ul>
+        <button class="btn btn-ghost" id="voiceBtn" disabled aria-disabled="true" data-i18n="try_voice">🎤 Try voice (coming soon)</button>
+      </div>
+      
+      <div class="card authority-contact">
+        <h3 data-i18n="authority_title">Contact Authorities</h3>
+        <p class="muted" data-i18n="authority_desc">Quick access to important legal authorities and helplines.</p>
+        <div class="authority-grid">
+          <div class="authority-item">
+            <div class="authority-icon">👮</div>
+            <div class="authority-info">
+              <h4 data-i18n="police_title">Police</h4>
+              <p class="authority-number">100</p>
+              <button class="btn btn-primary" onclick="window.open('tel:100')" data-i18n="call_now">Call Now</button>
+            </div>
+          </div>
+          <div class="authority-item">
+            <div class="authority-icon">👩</div>
+            <div class="authority-info">
+              <h4 data-i18n="women_helpline_title">Women Helpline</h4>
+              <p class="authority-number">1091</p>
+              <button class="btn btn-secondary" onclick="window.open('tel:1091')" data-i18n="call_now">Call Now</button>
+            </div>
+          </div>
+          <div class="authority-item">
+            <div class="authority-icon">💻</div>
+            <div class="authority-info">
+              <h4 data-i18n="cyber_crime_title">Cyber Crime</h4>
+              <p class="authority-number">1930</p>
+              <button class="btn btn-primary" onclick="window.open('tel:1930')" data-i18n="call_now">Call Now</button>
+            </div>
+          </div>
+          <div class="authority-item">
+            <div class="authority-icon">⚖️</div>
+            <div class="authority-info">
+              <h4 data-i18n="legal_aid_title">Legal Aid</h4>
+              <p class="authority-number">1800-345-0000</p>
+              <button class="btn btn-secondary" onclick="window.open('tel:18003450000')" data-i18n="call_now">Call Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">© <span id="year"></span> LegalEase • <span data-i18n="not_legal_advice">This is not legal advice. Prototype only.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
